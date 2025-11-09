@@ -19,7 +19,9 @@ INCFLAGS += $(SDL_CFLAGS)
 
 CFLAGS := -std=gnu99
 CFLAGS += -Wall
-CFLAGS += $(SDL_LDFLAGS)
+CFLAGS += -g2
+
+LDFLAGS += $(SDL_LDFLAGS)
 
 ifeq ($(UNAME), Darwin)
 	LDFLAGS += -framework OpenGL

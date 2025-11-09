@@ -1,0 +1,13 @@
+---
+BasedOnStyle: llvm
+BreakBeforeBraces: Linux
+AllowShortIfStatementsOnASingleLine: false
+IndentWidth: 8
+UseTab: Never
+# TabStop: 8
+ColumnLimit: 80
+AlignAfterOpenBracket: true
+IndentCaseLabels: false
+IndentGotoLabels: false
+IndentPPDirectives: None
+---

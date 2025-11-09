@@ -11,7 +11,11 @@ typedef struct Shader {
         uint32_t id;
 } Shader;
 
-Shader newShader(const char *const vertex_path, const char *const fragment_path);
+Shader newShader(const char *const vertex_path,
+                 const char *const fragment_path);
 void useShader(const Shader *const shader);
+
+void checkCompileErrors(const unsigned int shader);
+void checkLinkErrors(const unsigned int shader);
 
 #endif /* _SHADER_H */
